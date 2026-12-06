@@ -8,9 +8,9 @@ Standard library only.
 import os
 
 EXCUSE = (
-    "We're delaying launch because our final boss filed a formal "
-    "complaint after QA killed him 400 times a day, and HR won't "
-    "let us ship until he feels safe again."
+    "We're delaying launch because our final boss filed an HR "
+    "complaint after QA killed him 400 times a day, and we can't "
+    "ship until he's had time to heal."
 )
 
 
